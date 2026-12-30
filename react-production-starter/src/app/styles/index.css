@@ -1,0 +1,44 @@
+:root {
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+.skip-link {
+  position: absolute;
+  left: -100vw;
+  z-index: 1300;
+  background: #facc7c;
+  color: #c77b20;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 0.5rem;
+}
+
+:focus-visible {
+  outline: 2px solid #f19b29;
+  outline-offset: 2px;
+}
+
+/* Show a normal arrow over text everywhere, not the text (I-beam) cursor. */
+body {
+  cursor: default;
+}
+
+/* Keep the text cursor where people type. */
+input,
+textarea,
+[contenteditable='true'] {
+  cursor: text;
+}
+
+/* Clickable elements keep the hand pointer. */
+a,
+button,
+[role='button'],
+label,
+select,
+summary {
+  cursor: pointer;
+}
